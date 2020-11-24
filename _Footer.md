@@ -1,6 +1,5 @@
 **# Progetto-GS**
 
-***
 Sviluppo applicazione WPF.netFramework con gestione di database phpMyAdmin 
 Gestione -> Negozio componenti PC
 
