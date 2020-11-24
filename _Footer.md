@@ -5,6 +5,7 @@ Sviluppo applicazione WPF.netFramework con gestione di database phpMyAdmin
 Gestione -> Negozio componenti PC
 
 PROGETTO GS - NEGOZIO COMPONENTI PC
+
 Scope: creare un programma, utilizzando il linguaggio C# e appoggiandosi su un database SQL-based, funzionante come fronte per un negozio specializzato in componenti per PC fisso, con la particolare opzione di creazione completa di una lista di componenti assemblabili e compatibili tra loro già disponibili da ordinare al completamento.
 
 Team e mansionario:
