@@ -1,1 +1,1 @@
-****Gestione - GS****
+**Gestione - GS**
